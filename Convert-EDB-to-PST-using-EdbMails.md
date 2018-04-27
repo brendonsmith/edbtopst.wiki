@@ -1,7 +1,7 @@
 [Convert EDB to PST](https://www.edbmails.com/) using EdbMails recovery tool - EDB Recovery provides a complete solution to recover Exchange Database (EDB) files. It supports public and private folder recovery. Now a day’s Microsoft Exchange Server is a popular Email Exchange Server because It stores all organization email in a different database or a single database.
 
 
-***
+[![EdbMails EDB to PST Converter](https://www.edbmails.com/images/edbtopstreporterror.jpg)](http://edbmails.com)
 
 Recover corrupted EDB files Pub and Priv Folder.
 Recover deleted items

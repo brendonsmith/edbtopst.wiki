@@ -2,13 +2,14 @@ EdbMails [Convert EDB to PST](https://www.edbmails.com/) Exchange Recovery tool 
 
 * Simple and efficient EDB to PST Conversion. 
 
-*Exports Recovered mailboxes to Live Exchange Server or Office 365 as per requirement.
+* Exports Recovered mailboxes to Live Exchange Server or Office 365 as per requirement.
 
-*Supports MS Exchange Server 2016/2013/2010/2007/2003
+* No file size limitation whatsoever.
 
-*Allows selective recovery of mailbox items.
+* Supports MS Exchange Server 2016/2013/2010/2007/2003
 
-*No file size limitation.
+* Allows selective recovery of mailbox items.
+
 
 [![EDB to PST](https://www.edbmails.com/images/exportmultiple.jpg)](https://www.edbmails.com/)
 

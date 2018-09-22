@@ -10,7 +10,7 @@ EdbMails [EDB to PST Converter](https://www.edbmails.com/) tool is an efficient 
 
 *No file size limitation.
 
-[![EDB to PST Converter](https://www.edbmails.com/images/seo/Info1.png)](https://www.edbmails.com/)
+[![EDB to PST Converter](https://www.edbmails.com/images/seo/Info2.png)](https://www.edbmails.com/)
 
 EdbMails for Exchange Recovery has an interface that's easier to navigate . The software repairs damaged Exchange databases and recovers very last bit of data from all user mailboxes effectively. This mailboxes recovered are saved in individual PST files that can be split to sizes of upto 20GB. What makes EdbMails the most secure and reliable utility is the fact that it doesn't alter the contents of database under recovery in anyway.There can be a variety of reasons for EDB file corruption such as - hardware failure, human negligence, malicious  scripts, improper shutdown, JET errors, log file related issues etc. T
 

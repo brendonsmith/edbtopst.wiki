@@ -2,7 +2,7 @@ If your aim is to repair and recover exchange database files then there is no be
 
 Conversion of exchange database to Outlook PST has never more easier thanks to the outstanding operating efficiency of EdbMails . It also happens to be one of the most easy to use conversion tools out there. There is no file size limitation with EdbMails and can hence recover even very large exchange databases including all items like inbox, tasks, notes, sent items, arrangement and so on.
 
-The [https://www.edbmails.com/pages/edb-to-pst-converter.html](EDB to PST Converter) mentioned here has to be one of the stable and reliable method for exchanged recovery as thousands of veteran exchange administrators seem to think the same and place their trust in EdbMails. There can be many reasons for exchange failure such as EDB file corruption,hardware failure, human negligence, malicious  scripts, improper shutdown, JET errors, log file related issues etc. But whatever be the cause EdbMails can handle all corruption issues with ease.
+The [EDB to PST Converter](https://www.edbmails.com/pages/edb-to-pst-converter.html) mentioned here has to be one of the stable and reliable method for exchanged recovery as thousands of veteran exchange administrators seem to think the same and place their trust in EdbMails. There can be many reasons for exchange failure such as EDB file corruption,hardware failure, human negligence, malicious  scripts, improper shutdown, JET errors, log file related issues etc. But whatever be the cause EdbMails can handle all corruption issues with ease.
 
 [![EDB to PST Converter](https://www.edbmails.com/images/exportmultiple.jpg)](https://www.edbmails.com/pages/edb-to-pst-converter.html)
 

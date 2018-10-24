@@ -6,7 +6,7 @@ So you've been searching throughout the internet and happened to come across thi
 
 Features of EdbMails:
 
-Backings PUB.EDB files for Offline Conversion and selective Conversion of User Mailboxes
+Supports PUB.edb file conversion as well as granular exchange mailbox recovery.
 
 Dirty shutdown state repair is possible.
 
@@ -16,7 +16,7 @@ Preview of all the contents of EDB file before export.
 
 Recover all mailbox items, for example, Emails, Contacts, Calendar, Notes, Sent items, Attachments
 
-Additionally change over EDB file data in Pub1.EDB or Priv1.EDB Folders.
+Recover and convert all EDB file data in Pub1.EDB or Priv1.EDB Folders.
 
 Most common exchange errors like the JET errors can be easily fixed
 

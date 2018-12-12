@@ -16,8 +16,8 @@ EdbMails [**OST to PST Converter**](https://www.edbmails.com/pages/ost-to-pst-co
 
 ## Steps to Convert OST to PST using EdbMails
 
-1.Install and launch EdbMails application.
-2.Click Start your Free rial and Select ‘OST Recovery’.
-3.Browse for and select the OST file that you need to convert to PST.
-4.Select the items you need and click ‘Export Selected Mailbox / Folders to PST’ button to export the OST file to PST. Wait for the operation to finish.
+1. Install and launch EdbMails application.
+2. Click Start your Free rial and Select ‘OST Recovery’.
+3. Browse for and select the OST file that you need to convert to PST.
+4. Select the items you need and click ‘Export Selected Mailbox / Folders to PST’ button to export the OST file to PST. Wait for the operation to finish.
 The PST file can now be imported into Outlook and data within accessed.

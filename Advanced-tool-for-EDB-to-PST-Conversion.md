@@ -1,0 +1,6 @@
+
+Who doesn't want their exchange databases backed up after its the most important information store in an exchange server. The [**EDB to PST**](https://www.edbmails.com/) conversion with EdbMails doesn't take much time. Outlook PST files are preferred as they are more manageable. Thanks EdbMails Exchange EDB to PST tool, the tasks that used to be complicated in yesteryears like converting EDB along with all its components to PST files has now become easier than ever before. Owing to its straightforward design language even non technical users can use EdbMails with finesse. The tool can export exchange databases to PST without altering the information contained within them. EdbMails EDB to PST tool functions admirably with most of the versions of Exchange and Outlook. You are allowed to download the demo version of the tool to use all the features extensively and export 30 items from every folder of all mailboxes of Exchange to Outlook PST. This will give you an idea of how powerful EdbMails is.
+
+[![EDB to PST Converter](https://www.edbmails.com/images/edbtopstemailbox.png)](https://www.edbmails.com/)
+
+EDB to PST Converter offers specialized mechanisms in order to recover damaged EDB mailboxes into PST, EML, MSG and HTML file formats. You can effectively Migrate EDB mailbox to Office 365 and Live Exchange Server using EdbMails.
